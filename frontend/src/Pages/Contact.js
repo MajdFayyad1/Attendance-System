@@ -19,8 +19,8 @@ const Contact = () =>{
     return(
 
         <div className='container'>
-            <h3><strong>Contact-Us</strong></h3>
-            <h3><strong>Lebanese International University</strong></h3>
+            
+            <h3 className='a'><strong>Contact-Us</strong></h3>
             <div className="relative z-10 grid grid-cols-1 md:grid-cols-3 gap-6 p-10">
 
                     <div className="backdrop-blur-xl bg-white/10 border border-white/10 rounded-xl p-6 shadow-lg hover:bg-white/20 transition">
@@ -51,7 +51,7 @@ const Contact = () =>{
 
                 <div className='row'>
                 <label>Name : </label>
-                <input className='col-6' 
+                <input className='col-4' 
                 type='text' 
                 name='name' 
                 placeholder='Enter your name...' 
@@ -61,7 +61,7 @@ const Contact = () =>{
                 <br/>
                 <div className='row'>
                 <label>Email : </label>
-                <input className='col-6' 
+                <input className='col-4' 
                 type='email' 
                 name='email'
                 placeholder='Enter your email...' 
@@ -72,8 +72,7 @@ const Contact = () =>{
 
                 <div className='row'>
                 <label>message : </label>
-                <input  
-                rows='5'
+                <input  className='col-4'
                 type='text' 
                 name='message' 
                 placeholder='Enter your message...'
@@ -82,9 +81,8 @@ const Contact = () =>{
           
                 
                 <br/>
-                <button onClick={handleSubmit} className='' >submit!</button>
+                <button onClick={handleSubmit} className="b" >submit!</button>
             </form>
-            <br/><br/>
         </div>
     );
 }

@@ -1,30 +1,8 @@
-.navBar{
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 20px;
-}
-.rightSide a{
-  color: white;
-  text-decoration: none;
-  margin: 10px;
-  padding: 10px;
-}
-.rightSide a:hover{
-  background-color: darkgrey;
-  border-radius: 4px;
-}
 
-.footer{
-  justify-content: space-between;
-  text-align: center;
-}
 input[type="text"],
 input[type="email"],
 input[type="number"],
-input[type="password"] ,
-textarea{
-  width: 30%;
+input[type="password"] {
   padding: 12px;
   border: 1px solid #7e5c5c;
   border-radius: 8px;
@@ -37,27 +15,91 @@ input:focus {
   border-color: #774c4c49;
   box-shadow: 0 0 6px rgba(55, 56, 61, 0.3);
 }
-button {
+.b {
   width: 20%;
   padding: 12px;
   background: #515361;
   border: none;
-  border-radius: 8px;
+  border-radius: 50px;
   color: white;
   font-weight: 600;
   cursor: pointer;
   transition: 0.3s;
+  margin-left: 45px;
 }
 
 button:hover {
   background: #333;
 }
-@media (max-width: 500px) {
-  .form {
-    padding: 30px;
-  }
-}
-table{
+
+table,td,th{
   border:  3px solid white; 
-  border-collapse: collapse;
+}
+.login-container {
+    padding-left: 30rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  }
+  
+  .login-form h2 {
+    text-align: center;
+    margin-bottom: 1.5rem;
+    color: #333;
+  }
+  
+  .input-group {
+    position: relative;
+    margin-bottom: 1.5rem;
+  }
+  
+  .input-group input {
+    padding: 0.8rem 0.5rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    outline: none;
+    font-size: 1rem;
+  }
+  
+  .input-group input:focus {
+    border-color: #4caf50;
+  }
+  
+  .input-group label {
+    position: absolute;
+    top: 50%;
+    left: 0.5rem;
+    transform: translateY(-50%);
+    font-size: 1rem;
+    color: #aaa;
+    pointer-events: none;
+    transition: 0.2s;
+  }
+  
+  .input-group input:focus + label,
+  .input-group input:not(:placeholder-shown) + label {
+    color: white;
+    top: -10px;
+    left: 0.5rem;
+    font-size: 15px;
+  }
+td,th,tr{
+  background-color: #aaa;
+  align-items: center;
+}
+.tbl-name{
+  margin-left: 650px;
+}
+.tble-btn{
+  width: 50%;
+  padding: 4px;
+  background: #515361;
+  border: none;
+  border-radius: 50px;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.a{
+  margin-left: 50px;
 }
